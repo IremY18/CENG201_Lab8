@@ -1,3 +1,9 @@
+/**
+ * Your Name:        İrem Yılmaz
+ * Your Student ID:  240444011
+ * Your Date:        11.12.2026
+ */
+
 package Exercise1;
 
 import java.util.Arrays;
